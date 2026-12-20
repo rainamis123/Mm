@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="shared_captures" path="captures/" />
+    <cache-path name="shared_apk" path="apk/" />
+    <files-path name="custom_icons" path="icons/" />
+</paths>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyKit</string>
+    <string name="accessibility_service_description">Used only when you tap Screen Lock, Screenshot, or Text Selection from the floating menu to lock your screen (keeping biometric unlock), capture screenshots without repeated system dialogs, or extract text. Never monitors typing, passwords, or background activity.</string>
+    <string name="device_admin_description">Optional fallback to lock the device screen with one tap from MyKit when Accessibility lock is not enabled.</string>
+    <string name="notification_channel_service">Floating Shortcut Service</string>
+    <string name="notification_channel_timer">Timer Alerts</string>
+</resources>

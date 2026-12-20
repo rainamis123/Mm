@@ -1,0 +1,6 @@
+{
+  "name": "MyKit",
+  "description": "All-in-one floating utility toolbox with 18 real Android tools, customizable circular and vertical floating menus, edge ruler, editable timer alarm, direct screen crop, and offline/permission-aware controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
